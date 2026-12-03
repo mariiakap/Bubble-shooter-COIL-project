@@ -1,7 +1,9 @@
 Bubble Fantasy Shooter — Documentation
 
 1. Game Overview
-Bubble Fantasy Shooter is a classic bubble shooter game developed in Python using the Pygame library. The player shoots colored bubbles toward the upper part of the board to connect groups of at least three bubbles of the same color. Once all bubbles have been cleared, the level is completed.
+Bubble Fantasy Shooter is a classic bubble shooter game developed in Python using the Pygame library.
+The player shoots colored bubbles toward the upper part of the board to connect groups of at least three bubbles of the same color.
+Once all bubbles have been cleared, the level is completed.
 The game offers six themed worlds with procedurally generated graphics — no external files need to be downloaded:
 •	🎄 Christmas — Christmas-themed elements (Christmas trees, presents, snowmen)
 •	🐣 Easter — Easter-themed elements (Easter eggs, bunnies, flowers)
@@ -10,7 +12,7 @@ The game offers six themed worlds with procedurally generated graphics — no ex
 •	🎃 Halloween — pumpkins, ghosts, bats
 •	🐚 Underwater — underwater-themed elements (fish, seashells, turtles)
 
-2. System Requirements
+3. System Requirements
 Requirement	Description
 Operating system	Windows (WSL with Ubuntu) or any other system with Python
 Python	Version 3.7 or later
@@ -18,7 +20,7 @@ Library	pygame (installed via pip)
 X11 server	Required only when running through WSL (VcXsrv / MobaXterm)
 
 
-3. Installation and Launch
+4. Installation and Launch
 Step 1 — Installing Dependencies (WSL)
 sudo apt update
 sudo apt install python3 python3-venv python3-pip
@@ -29,7 +31,7 @@ sudo apt install python3-dev libsdl2-dev libsdl2-image-dev libsdl2-ttf-dev libsd
 python3 -m pip install pygame
 python bubble_shooter_final.py
 
-4. Controls
+5. Controls
 Basic Controls
 Key / Action	Description
 Mouse	Aiming
