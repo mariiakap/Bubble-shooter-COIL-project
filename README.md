@@ -5,12 +5,14 @@ Bubble Fantasy Shooter is a classic bubble shooter game developed in Python usin
 The player shoots colored bubbles toward the upper part of the board to connect groups of at least three bubbles of the same color.
 Once all bubbles have been cleared, the level is completed.
 The game offers six themed worlds with procedurally generated graphics — no external files need to be downloaded:
-•	🎄 Christmas — Christmas-themed elements (Christmas trees, presents, snowmen)
-•	🐣 Easter — Easter-themed elements (Easter eggs, bunnies, flowers)
-•	🌲 Forest — forest-themed elements (mushrooms, acorns, pine trees)
-•	🦋 Butterflies — butterflies and flower fields
-•	🎃 Halloween — pumpkins, ghosts, bats
-•	🐚 Underwater — underwater-themed elements (fish, seashells, turtles)
+
+
+🎄 Christmas — Christmas-themed elements (Christmas trees, presents, snowmen)
+🐣 Easter — Easter-themed elements (Easter eggs, bunnies, flowers)
+🌲 Forest — forest-themed elements (mushrooms, acorns, pine trees)
+🦋 Butterflies — butterflies and flower fields
+🎃 Halloween — pumpkins, ghosts, bats
+🐚 Underwater — underwater-themed elements (fish, seashells, turtles)
 
 3. System Requirements
 Requirement	Description
