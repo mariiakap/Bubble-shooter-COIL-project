@@ -6,7 +6,6 @@ The player shoots colored bubbles toward the upper part of the board to connect 
 Once all bubbles have been cleared, the level is completed.
 The game offers six themed worlds with procedurally generated graphics — no external files need to be downloaded:
 
-
 🎄 Christmas — Christmas-themed elements (Christmas trees, presents, snowmen)
 🐣 Easter — Easter-themed elements (Easter eggs, bunnies, flowers)
 🌲 Forest — forest-themed elements (mushrooms, acorns, pine trees)
@@ -20,7 +19,6 @@ Operating system	Windows (WSL with Ubuntu) or any other system with Python
 Python	Version 3.7 or later
 Library	pygame (installed via pip)
 X11 server	Required only when running through WSL (VcXsrv / MobaXterm)
-
 
 4. Installation and Launch
 Step 1 — Installing Dependencies (WSL)
@@ -53,9 +51,6 @@ R	Restart the game
 Shift + D	Switch difficulty
 F11 lub Alt + Enter	Fullscreen / windowed mode
 
-
-
-
 5. Game Modes
 Mode	Description
 CLASSIC	Classic gameplay with no time limit
@@ -75,10 +70,6 @@ CHALLENGE 180	180 seconds — running out of time means losing the level
 4.	Losing — bubbles touch the danger line, or time runs out in timed modes.
 5.	Winning — clear all bubbles from the board. In timed modes, the remaining time is added to the score as a bonus.
 6.	Combo — consecutive hits without an intervening delay multiply the score: (combo - 1) × 25.
-
-
-
-
 
 7. Scoring System
 Item	Points
