@@ -32,11 +32,6 @@ Run the following commands in your WSL terminal:
 sudo apt update
 sudo apt install python3 python3-venv python3-pip
 
-mkdir "your folder" && cd "your folder"
-
-python3 -m venv bubbles
-source bubbles/bin/activate
-
 sudo apt install python3-dev libsdl2-dev libsdl2-image-dev libsdl2-ttf-dev libsdl2-mixer-dev libportmidi-dev libfreetype6-dev libjpeg-dev libpng-dev build-essential -y
 
 python3 -m pip install pygame
